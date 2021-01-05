@@ -1,5 +1,5 @@
 ### Todo
-* adding Au coating of 2um thickness
+* Adding Au coating of 2um thickness
 * Reading binary input file for SR-photons
 
 
