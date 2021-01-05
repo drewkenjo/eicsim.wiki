@@ -1,9 +1,9 @@
 ### Todo
 * adding Au coating of 2um thickness
+* Reading binary input file for SR-photons
 
 
 ### Past
-* Reading binary input file for SR-photons
 * ~~New geometry from Marcy~~
   * infinitely thin geometry
   * incompatible with Geant4 geometry
