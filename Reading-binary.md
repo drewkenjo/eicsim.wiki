@@ -1,5 +1,3 @@
-When I read first 50 floats (4 bytes each) from the binary file, I got the numbers below. It's clear that you have 14 numbers, not 10.
-
 |#| value| meaning |
 |----|----|----|
 | `0:` | `5.60519e-44` | UNKNOWN 1 |
