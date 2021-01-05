@@ -1,4 +1,5 @@
 ### Todo
+* New geometry???
 * Adding Au coating of 2um thickness
 * Reading binary input file for SR-photons
 
