@@ -21,3 +21,17 @@
 
 ### 1D energy deposited: one entry per one input photon per stave
 ![image](https://user-images.githubusercontent.com/13206395/109481702-16e25680-7a4b-11eb-958c-d2c94e0ca512.png)
+
+***
+### X vs Y coordiinates of hits in Be and SVT weighted by energy deposited
+![image](https://user-images.githubusercontent.com/13206395/109485846-22844c00-7a50-11eb-84ed-471f4c197091.png)
+
+***
+
+### energy deposited in svt layers integrated over 10 bunches
+![image](https://user-images.githubusercontent.com/13206395/109485884-2c0db400-7a50-11eb-88f4-5179120911aa.png)
+
+***
+
+### energy deposited in svt layers integrated over 10 bunches and normalized by layer's mass
+![image](https://user-images.githubusercontent.com/13206395/109485933-39c33980-7a50-11eb-8fa3-8581d0c97a14.png)
