@@ -1,4 +1,4 @@
-## The results of simulation on February 2021
+## The simulation results of February 2021
 * **10 electron bunches**
 * **from Vitaly's email: one bunch is approximately 0.19 E+10 photons corresponding to exactly 1.201 E+10 electrons**
 * **note: geometry of August 2020**
