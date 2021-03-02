@@ -2,7 +2,7 @@
 * **10 electron bunches**
 * **from Vitaly's email: one bunch is approximately 0.19 E+10 photons corresponding to exactly 1.201 E+10 electrons**
 * **note: geometry of August 2020**
-* **note: no golden layer**
+* **note: no gold coating**
 
 | Layer | Number of staves | Single stave mass | Single stave dimensions |
 | ------|:----------------:| :---------------: | ----------------------: |
