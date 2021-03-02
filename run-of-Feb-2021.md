@@ -37,5 +37,8 @@
 ![image](https://user-images.githubusercontent.com/13206395/109485933-39c33980-7a50-11eb-8fa3-8581d0c97a14.png)
 
 ### energy deposited in svt staves integrated over 10 bunches and normalized by layer's mass
-
 ![image](https://user-images.githubusercontent.com/13206395/109672568-2775f800-7b43-11eb-8b84-2caf062e1034.png)
+
+### energy deposited in svt staves integrated over 10 bunches and normalized by layer's mass (text mode)
+![image](https://user-images.githubusercontent.com/13206395/109674057-9a33a300-7b44-11eb-8c07-8952f1542393.png)
+
