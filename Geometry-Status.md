@@ -18,3 +18,20 @@
 
 
 ![image](https://user-images.githubusercontent.com/13206395/109675678-ffd45f00-7b45-11eb-825b-309d9922fb16.png)
+
+
+# Appendix
+## FreeCAD commands:
+* Compound, Union, Refine shape, 3D offset (fill solid)
+
+* Make shell:<br>
+`shell = Part.makeShell(objectlist)`<br>
+`Part.show(shell)`
+
+* rotate:<br>
+`import Draft`<br>
+`from FreeCAD import Vector`<br>
+`Draft.rotate(Gui.Selection.getSelection(), 90, center=Vector(0,0,0), axis=Vector(0,1,0), copy=False)`<br>
+
+* export:<br>
+``<br>
