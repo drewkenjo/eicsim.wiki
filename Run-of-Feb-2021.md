@@ -1,8 +1,11 @@
-## The simulation results of February 2021
+# The details of simulation 02.2021
+* **Detector chamber geometry file: `Detector chamber 3-20-20.stp`**
+* **Upstream geometry based on vaccuum space model: `Electron beam pipe 200818.stp`**
+* **No Au coating**
 * **10 electron bunches**
 * **from Vitaly's email: one bunch is approximately 0.19 E+10 photons corresponding to exactly 1.201 E+10 electrons**
-* **note: geometry of August 2020**
-* **note: no gold coating**
+
+### SVT details
 
 | Layer | Number of staves | Single stave mass | Single stave dimensions |
 | ------|:----------------:| :---------------: | ----------------------: |
@@ -13,6 +16,8 @@
 | 5th   | 26 | 6.7104 | 0.15 x 40 x 480 |
 
 ***
+
+# Results
 
 ### Energy deposited for each stave (Y axis): one entry per one input photon per stave
 ![image](https://user-images.githubusercontent.com/13206395/109483537-5ca01e80-7a4d-11eb-981d-fc02a73ec70d.png)
