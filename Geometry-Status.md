@@ -34,4 +34,4 @@
 `Draft.rotate(Gui.Selection.getSelection(), 90, center=Vector(0,0,0), axis=Vector(0,1,0), copy=False)`<br>
 
 * export:<br>
-`[Mesh.export(o, o.Label.replace(' ','_')) for o in Gui.Selection.getSelection()]`<br>
+`[Mesh.export([o], o.Label.replace(' ','_')) for o in Gui.Selection.getSelection()]`<br>
