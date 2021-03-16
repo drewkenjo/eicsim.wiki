@@ -1,6 +1,6 @@
 # March 16, 2020
-* Geometry for electron pipe and upstream pipe from vaccuum space model `Detector chamber 210211 aligned.stp` |
-* Detector chamber from `Detector chamber 210222.stp` |
+* Geometry for electron pipe and upstream pipe from vaccuum space model `Detector chamber 210211 aligned.stp`
+* Detector chamber from `Detector chamber 210222.stp`
 
 | visible photon absorbers (yellow) from `Detector chamber 210211 aligned.stp`** |
 | --- |
