@@ -1,4 +1,5 @@
 # How to submit jobs
+jsub script:
 ```
 JOBNAME:  eicsim
 OS:       general
