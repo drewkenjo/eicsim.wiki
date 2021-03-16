@@ -4,16 +4,7 @@
 * **No Au coating**
 * **10 electron bunches**<br>
 from Vitaly's email: one bunch is approximately 0.19 E+10 photons corresponding to exactly 1.201 E+10 electrons
-
-### SVT details
-
-| Layer | Number of staves | Single stave mass | Single stave dimensions |
-| ------|:----------------:| :---------------: | ----------------------: |
-| 1st   | 16 | 0.2563 | 0.05 x 20 x 110 |
-| 2nd   | 12 | 2.5164 | 0.15 x 40 x 180 |
-| 3rd   | 18 | 3.3552 | 0.15 x 40 x 240 |
-| 4th   | 23 | 5.0328 | 0.15 x 40 x 360 |
-| 5th   | 26 | 6.7104 | 0.15 x 40 x 480 |
+* SVT details can be found on [geometry page](https://github.com/drewkenjo/eicsim/wiki/Geometry-Status)
 
 ***
 
