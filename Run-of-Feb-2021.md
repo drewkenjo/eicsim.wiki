@@ -2,8 +2,7 @@
 * **Detector chamber geometry file: `Detector chamber 3-20-20.stp`**
 * **Upstream geometry based on vaccuum space model: `Electron beam pipe 200818.stp`**
 * **No Au coating**
-* **10 electron bunches**
-* **from Vitaly's email: one bunch is approximately 0.19 E+10 photons corresponding to exactly 1.201 E+10 electrons**
+* **10 electron bunches**, from Vitaly's email: one bunch is approximately 0.19 E+10 photons corresponding to exactly 1.201 E+10 electrons
 
 ### SVT details
 
