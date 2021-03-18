@@ -1,2 +1,2 @@
 1. [**Geometry status**](https://github.com/drewkenjo/eicsim/wiki/Geometry-Status)
-2. [**Run 02.2021**](https://github.com/drewkenjo/eicsim/wiki/Run-of-Feb-2021)
+2. [**Run 2021.02.20**](https://github.com/drewkenjo/eicsim/wiki/Run-2021.02.20)
