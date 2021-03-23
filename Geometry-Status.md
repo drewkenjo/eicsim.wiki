@@ -1,6 +1,6 @@
 #Vacuum details
 
-<img src=https://user-images.githubusercontent.com/13206395/112109845-7504e400-8b88-11eb-8934-86217dea2894.png width=700px>
+<img src=https://user-images.githubusercontent.com/13206395/112109845-7504e400-8b88-11eb-8934-86217dea2894.png width=500px>
 
 # SVT details
 
