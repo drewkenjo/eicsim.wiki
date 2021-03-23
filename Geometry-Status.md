@@ -1,3 +1,7 @@
+#Vacuum details
+
+![image](https://user-images.githubusercontent.com/13206395/112109845-7504e400-8b88-11eb-8934-86217dea2894.png)
+
 # SVT details
 
 | Layer | Number of staves | Single stave mass | Single stave dimensions |
