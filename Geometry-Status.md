@@ -8,21 +8,6 @@
 | 4th   | 23 | 5.0328 | 0.15 x 40 x 360 |
 | 5th   | 26 | 6.7104 | 0.15 x 40 x 480 |
 
-# Vacuum details
-
-```
-PV = nRT
-n = PV/RT
-rho1 = m1/V = n1 M1/V = P M1 /RT
-rho2 = m2/V = n2 M2/V = P M2 /RT
-rho3 = 0.95 rho1 + 0.05 rho2
-M1 = 2.016 
-M2 = 28.01
-R = 8.3145
-P = 1e-12 bar = 1e-7 Pa
-rho1 = 1e-7 2.016 / RT
-```
-
 
 
 # March 16, 2020
