@@ -29,4 +29,4 @@
 
 | Animation of photons propagating in beamline |
 | -- |
-| <img width=500 src=https://user-images.githubusercontent.com/1372664/122967657-b14b0a80-d358-11eb-9ca6-807cc91c7307.gif> |
+| <img width=500 src=https://user-images.githubusercontent.com/1372664/122968473-93ca7080-d359-11eb-95be-8b8af332d0d5.gif> |
